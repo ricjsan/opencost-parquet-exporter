@@ -38,7 +38,7 @@ def ignored_alloc_key_list(ignored_alloc_keys):
         return ignored_alloc_keys.get('keys', [])
     return list(ignored_alloc_keys)
 
-# pylint: disable=R0912,R0913,R0914,R0915
+# pylint: disable=R0912,R0913,R0914,R0915,line-too-long,too-many-positional-arguments
 def get_config(
         hostname=None,
         port=None,

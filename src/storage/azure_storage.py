@@ -19,7 +19,7 @@ handler = logging.StreamHandler(stream=sys.stdout)
 logger.addHandler(handler)
 
 
-# pylint: disable=R0903
+# pylint: disable=broad-exception-caught,too-few-public-methods
 class AzureStorage(BaseStorage):
     """
     A class to handle data storage in Azure Blob Storage.
@@ -71,7 +71,6 @@ class AzureStorage(BaseStorage):
                 data=parquet_file, blob_type=BlobType.BlockBlob)
             if response:
                 return f"{blob_client.url}"
-        # pylint: disable=W0718
         except Exception as e:
             logger.error(e)
 
